@@ -10,7 +10,7 @@ from rest_framework.response import Response
 from rest_framework.authtoken.models import Token
 from django.contrib.auth import authenticate
 from .models import (
-    User, Service, RepairRequest, RepairProgressUpdate, Feedback, StaffProfile,
+    User, Service, RepairRequest, Feedback, StaffProfile,
     Payment, SupportTicket,
 )
 from .serializers import (

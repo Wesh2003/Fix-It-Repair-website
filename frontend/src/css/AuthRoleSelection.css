@@ -10,9 +10,9 @@
 .auth-role-option {
   align-items: center;
   background: #fff;
-  border: 1px solid #e1e8df;
+  border: 1px solid #e5e7eb;
   border-radius: 8px;
-  color: #263b31;
+  color: #1f2937;
   display: flex;
   gap: 15px;
   justify-content: space-between;
@@ -22,9 +22,9 @@
 }
 
 .auth-role-option:hover {
-  background: #f7faf4;
-  border-color: #9ab88e;
-  color: #245247;
+  background: #f9fafb;
+  border-color: #d1dfd3;
+  color: #6f8f78;
   transform: translateY(-1px);
 }
 
@@ -38,12 +38,12 @@
 }
 
 .auth-role-option small {
-  color: #748078;
+  color: #6b7280;
   font-size: 11px;
 }
 
 .auth-role-arrow {
-  color: #54836d;
+  color: #6f8f78;
   font-size: 19px;
   flex: 0 0 auto;
 }

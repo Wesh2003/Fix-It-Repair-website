@@ -1,13 +1,7 @@
 import Entry from "../components/Entry";
 
-function EntryPage({isAuthenticated}) {
-  // State to track authentication status
-
-  return (
-    <div className='EntryPageage'>
-      <Entry/>      
-    </div>
-  );
+function EntryPage() {
+  return <Entry />;
 }
 
 export default EntryPage;

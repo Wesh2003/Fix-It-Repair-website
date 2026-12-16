@@ -1,5 +1,4 @@
 // User Sign up page
-import React from 'react';
 import StudentSignUp from  '../components/StudentSignUp';
 
 
