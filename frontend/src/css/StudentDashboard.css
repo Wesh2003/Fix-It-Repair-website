@@ -1,13 +1,13 @@
 .dashboard-page {
-  background: #f8f9f5;
-  color: #172a26;
+  background: #f9fafb;
+  color: #1f2937;
   min-height: 100vh;
 }
 
 .dashboard-header {
   align-items: center;
   background: white;
-  border-bottom: 1px solid #e7ebe3;
+  border-bottom: 1px solid #e5e7eb;
   display: flex;
   justify-content: space-between;
   padding: 15px max(24px, calc((100vw - 1100px) / 2));
@@ -15,7 +15,7 @@
 
 .dashboard-user {
   align-items: center;
-  color: #52615b;
+  color: #6b7280;
   display: flex;
   font-size: 12px;
   gap: 19px;
@@ -25,7 +25,7 @@
 .dashboard-list-heading button {
   background: transparent;
   border: 0;
-  color: #47725d;
+  color: #6f8f78;
   cursor: pointer;
   font-size: 11px;
   font-weight: 700;
@@ -43,7 +43,7 @@
 }
 
 .dashboard-heading h1 {
-  color: #172a26;
+  color: #1f2937;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: clamp(30px, 5vw, 42px);
   font-weight: 700;
@@ -52,7 +52,7 @@
 }
 
 .dashboard-heading > p:last-child {
-  color: #6d7a72;
+  color: #6b7280;
   font-size: 13px;
   margin: 9px 0 0;
 }
@@ -66,14 +66,14 @@
 
 .dashboard-panel {
   background: white;
-  border: 1px solid #e8ede5;
+  border: 1px solid #e5e7eb;
   border-radius: 11px;
   min-width: 0;
   padding: 23px;
 }
 
 .dashboard-panel h2 {
-  color: #263b31;
+  color: #1f2937;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: 16px;
   font-weight: 700;
@@ -100,9 +100,9 @@
 
 .dashboard-empty,
 .dashboard-hint {
-  background: #f5f7f2;
+  background: #f3f6f3;
   border-radius: 6px;
-  color: #748078;
+  color: #6b7280;
   font-size: 12px;
   line-height: 1.65;
   margin: 0;
@@ -121,7 +121,7 @@
 }
 
 .request-item {
-  border-top: 1px solid #edf0ea;
+  border-top: 1px solid #e5e7eb;
   padding: 15px 0;
 }
 
@@ -138,14 +138,14 @@
 }
 
 .request-item-top strong {
-  color: #344a3c;
+  color: #1f2937;
   font-size: 12px;
 }
 
 .request-status {
-  background: #eef4e9;
+  background: #f1f5f1;
   border-radius: 20px;
-  color: #527b55;
+  color: #6f8f78;
   flex: 0 0 auto;
   font-size: 9px;
   font-weight: 700;
@@ -159,8 +159,8 @@
 }
 
 .status-completed {
-  background: #e7f2ec;
-  color: #39745e;
+  background: #f1f5f1;
+  color: #6f8f78;
 }
 
 .status-cancelled {
@@ -169,19 +169,19 @@
 }
 
 .request-item p {
-  color: #718078;
+  color: #6b7280;
   font-size: 11px;
   line-height: 1.6;
   margin: 9px 0 5px;
 }
 
 .request-location {
-  color: #929d95;
+  color: #9ca3af;
   font-size: 10px;
 }
 
 .request-photo-link {
-  color: #39745e;
+  color: #6f8f78;
   display: inline-block;
   font-size: 10px;
   font-weight: 700;
@@ -189,7 +189,7 @@
 }
 
 .request-progress-list {
-  border-left: 2px solid #dfe9d9;
+  border-left: 2px solid #e6ece7;
   display: grid;
   gap: 8px;
   list-style: none;
@@ -203,13 +203,13 @@
 }
 
 .request-progress-list li > span {
-  color: #52615b;
+  color: #6b7280;
   font-size: 10px;
   line-height: 1.5;
 }
 
 .request-progress-list time {
-  color: #929d95;
+  color: #9ca3af;
   font-size: 9px;
 }
 

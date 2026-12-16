@@ -7,7 +7,7 @@
 
 .operations-stats article {
   background: #fff;
-  border: 1px solid #e8ede5;
+  border: 1px solid #e5e7eb;
   border-radius: 9px;
   display: grid;
   gap: 9px;
@@ -16,12 +16,12 @@
 
 .operations-stats span,
 .operations-count {
-  color: #748078;
+  color: #6b7280;
   font-size: 11px;
 }
 
 .operations-stats strong {
-  color: #245247;
+  color: #6f8f78;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: 25px;
 }
@@ -45,7 +45,7 @@
 }
 
 .operations-item {
-  border-top: 1px solid #edf0ea;
+  border-top: 1px solid #e5e7eb;
   padding: 19px 0;
 }
 
@@ -62,7 +62,7 @@
 }
 
 .operations-item-heading h3 {
-  color: #344a3c;
+  color: #1f2937;
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
@@ -70,7 +70,7 @@
 }
 
 .operations-label {
-  color: #54836d;
+  color: #6f8f78;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.7px;
@@ -79,14 +79,14 @@
 }
 
 .operations-meta {
-  color: #718078;
+  color: #6b7280;
   font-size: 11px;
   line-height: 1.55;
   margin: 8px 0 0;
 }
 
 .operations-photo-link {
-  color: #39745e;
+  color: #6f8f78;
   display: inline-block;
   font-size: 11px;
   font-weight: 700;
@@ -95,7 +95,7 @@
 
 .operations-progress-list,
 .request-progress-list {
-  border-left: 2px solid #dfe9d9;
+  border-left: 2px solid #e6ece7;
   display: grid;
   gap: 9px;
   list-style: none;
@@ -111,14 +111,14 @@
 
 .operations-progress-list li > span,
 .request-progress-list li > span {
-  color: #52615b;
+  color: #6b7280;
   font-size: 11px;
   line-height: 1.5;
 }
 
 .operations-progress-list small,
 .request-progress-list time {
-  color: #929d95;
+  color: #9ca3af;
   font-size: 9px;
 }
 
@@ -131,7 +131,7 @@
 
 .operations-progress-form label,
 .report-filters label {
-  color: #33463b;
+  color: #1f2937;
   display: grid;
   font-size: 11px;
   font-weight: 700;
@@ -142,9 +142,9 @@
 .report-filters input,
 .report-filters select {
   background: #fff;
-  border: 1px solid #dfe6dc;
+  border: 1px solid #e5e7eb;
   border-radius: 6px;
-  color: #263b31;
+  color: #1f2937;
   font-size: 12px;
   min-height: 38px;
   padding: 9px 10px;
@@ -163,7 +163,7 @@
 
 .report-filters {
   align-items: end;
-  border-bottom: 1px solid #edf0ea;
+  border-bottom: 1px solid #e5e7eb;
   display: grid;
   gap: 11px;
   grid-template-columns: minmax(210px, 2fr) repeat(3, minmax(125px, 1fr));
@@ -178,7 +178,7 @@
 .report-filter-reset {
   background: transparent;
   border: 0;
-  color: #47725d;
+  color: #6f8f78;
   cursor: pointer;
   font-size: 11px;
   font-weight: 700;
@@ -187,7 +187,7 @@
 }
 
 .report-filter-count {
-  color: #748078;
+  color: #6b7280;
   font-size: 10px;
   justify-self: end;
   padding: 8px 0;
@@ -213,7 +213,7 @@
 }
 
 .operations-assign-form label {
-  color: #33463b;
+  color: #1f2937;
   font-size: 11px;
   font-weight: 700;
   grid-column: 1 / -1;
@@ -221,9 +221,9 @@
 
 .operations-assign-form select {
   background: #fff;
-  border: 1px solid #dfe6dc;
+  border: 1px solid #e5e7eb;
   border-radius: 6px;
-  color: #263b31;
+  color: #1f2937;
   font-size: 12px;
   min-height: 38px;
   padding: 8px 10px;
@@ -242,28 +242,28 @@
 
 .operations-table th,
 .operations-table td {
-  border-top: 1px solid #edf0ea;
-  color: #52615b;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
   font-size: 11px;
   padding: 12px 9px;
   text-align: left;
 }
 
 .operations-table th {
-  color: #748078;
+  color: #6b7280;
   font-size: 10px;
   font-weight: 700;
 }
 
 .operations-table td:first-child {
-  color: #344a3c;
+  color: #1f2937;
   font-weight: 600;
 }
 
 .operations-user-action {
   background: transparent;
   border: 0;
-  color: #47725d;
+  color: #6f8f78;
   cursor: pointer;
   font-size: 11px;
   font-weight: 700;
@@ -283,7 +283,7 @@
 }
 
 .operations-user-edit label {
-  color: #33463b;
+  color: #1f2937;
   display: grid;
   font-size: 10px;
   font-weight: 700;
@@ -292,9 +292,9 @@
 
 .operations-user-edit input {
   background: #fff;
-  border: 1px solid #dfe6dc;
+  border: 1px solid #e5e7eb;
   border-radius: 6px;
-  color: #263b31;
+  color: #1f2937;
   font-size: 12px;
   min-height: 36px;
   padding: 8px 10px;

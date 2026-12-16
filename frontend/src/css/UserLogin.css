@@ -1,14 +1,14 @@
 .auth-page {
   background:
-    radial-gradient(ellipse at 86% 9%, rgb(201 239 119 / 22%), transparent 34%),
-    #f8f9f5;
+    radial-gradient(ellipse at 86% 9%, rgb(220 232 221 / 42%), transparent 34%),
+    #f9fafb;
   min-height: 100vh;
   padding: 28px max(24px, calc((100vw - 1060px) / 2));
 }
 
 .auth-brand {
   align-items: center;
-  color: #172a26;
+  color: #1f2937;
   display: inline-flex;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: 23px;
@@ -18,14 +18,14 @@
 }
 
 .auth-brand > span:last-child > span {
-  color: #43816b;
+  color: #245247;
 }
 
 .auth-brand-mark {
   align-items: center;
   background: #245247;
   border-radius: 9px;
-  color: #c9ef77;
+  color: #dce8dd;
   display: inline-flex;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: 16px;
@@ -36,16 +36,16 @@
 
 .auth-card {
   background: white;
-  border: 1px solid #e8ede5;
+  border: 1px solid #e5e7eb;
   border-radius: 14px;
-  box-shadow: 0 20px 60px rgb(34 58 45 / 8%);
+  box-shadow: 0 20px 60px rgb(31 41 55 / 8%);
   margin: 52px auto 40px;
   max-width: 480px;
   padding: 38px 42px;
 }
 
 .auth-kicker {
-  color: #54836d;
+  color: #6f8f78;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.2px;
@@ -53,7 +53,7 @@
 }
 
 .auth-card h1 {
-  color: #172a26;
+  color: #1f2937;
   font-family: 'Manrope', 'Segoe UI', sans-serif;
   font-size: 28px;
   font-weight: 700;
@@ -62,7 +62,7 @@
 }
 
 .auth-description {
-  color: #6d7a72;
+  color: #6b7280;
   font-size: 13px;
   line-height: 1.65;
   margin: 10px 0 25px;
@@ -74,7 +74,7 @@
 }
 
 .auth-form label {
-  color: #33463b;
+  color: #1f2937;
   display: grid;
   font-size: 11px;
   font-weight: 700;
@@ -85,9 +85,9 @@
 .auth-form select,
 .auth-form textarea {
   background: #fff;
-  border: 1px solid #dfe6dc;
+  border: 1px solid #e5e7eb;
   border-radius: 6px;
-  color: #263b31;
+  color: #1f2937;
   font-size: 13px;
   font-weight: 400;
   min-height: 43px;
@@ -97,14 +97,14 @@
 
 .auth-form input::placeholder,
 .auth-form textarea::placeholder {
-  color: #9aa49c;
+  color: #9ca3af;
 }
 
 .auth-form input:focus,
 .auth-form select:focus,
 .auth-form textarea:focus {
-  border-color: #7eaa7a;
-  box-shadow: 0 0 0 3px rgb(126 170 122 / 14%);
+  border-color: #8da994;
+  box-shadow: 0 0 0 3px rgb(111 143 120 / 18%);
   outline: none;
 }
 
@@ -114,7 +114,7 @@
 }
 
 .auth-submit {
-  background: #245247;
+  background: #ff6b35;
   border: 0;
   border-radius: 6px;
   color: white;
@@ -127,7 +127,7 @@
 }
 
 .auth-submit:hover:not(:disabled) {
-  background: #183e34;
+  background: #e85a2a;
 }
 
 .auth-submit:disabled {
@@ -150,20 +150,20 @@
 }
 
 .auth-success {
-  background: #edf5e8;
-  color: #426d4e;
+  background: #f1f5f1;
+  color: #6f8f78;
   margin-bottom: 16px;
 }
 
 .auth-switch {
-  color: #718078;
+  color: #6b7280;
   font-size: 11px;
   margin: 23px 0 0;
   text-align: center;
 }
 
 .auth-switch a {
-  color: #39745e;
+  color: #6f8f78;
   font-weight: 700;
   text-decoration: none;
 }
